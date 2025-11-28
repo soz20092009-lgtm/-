@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+</body>
+</html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>CALUCATOR PROJECT</title>
+    </head>
+    <body>
+        <H1>
+   سهیل ضیایی پور
+</H1>
+        <input type="number" id="num1" placeholder="عدداول">
+        <br>
+        <br>
+            <input type="number" id="num2" placeholder="عدد دوم"> 
+     <br> 
+     <br> 
+     <button onclick="multy()">ضرب</button>    
+     <button onclick="divi()">تقسیم</button>    
+     <button onclick="add()">جمع</button>    
+     <button onclick="sub()">تفریق</button>    
+     <button onclick="avg()">میانگین</button>    
+     <br> 
+     <br> 
+     <input type="number"id="result" placeholder="نتیجه" readonly> 
+    </body> 
+    <script> 
+    function multy() { 
+            var IN1 = Number(document.getElementById("num1").value); 
+            var IN2 = Number(document.getElementById("num2").value); 
+            document.getElementById("result").value = IN1 * IN2; 
+        } 
+        function divi() { 
+            var IN3 = Number(document.getElementById("num1").value); 
+            var IN4 = Number(document.getElementById("num2").value); 
+            document.getElementById("result").value = IN3/IN4; 
+     
+        } 
+        function sub() { 
+             var IN5 = Number(document.getElementById("num1").value); 
+            var IN6 = Number(document.getElementById("num2").value); 
+            document.getElementById("result").value = IN5 - IN6; 
+        } 
+        function add() { 
+            var IN7 = Number(document.getElementById("num1").value); 
+            var IN8 = Number(document.getElementById("num2").value); 
+            document.getElementById("result").value = IN7 + IN8; 
+     
+        } 
+        function avg() {  
+            var IN9 = Number(document.getElementById("num1").value); 
+             var IN10 = Number(document.getElementById("num2").value); 
+             document.getElementById("result").value = (IN9 + IN10)/2; 
+        } 
+    </script> 
+    </html>
+    </body>
+    </html>
